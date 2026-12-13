@@ -2,10 +2,9 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:434343&height=220&section=header&text=Himanshu%20Joshi&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer%20%40%20BinaryDots&descAlignY=58&descSize=20" width="100%"/>
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2600&pause=900&color=000000&center=true&vCenter=true&width=720&lines=Building+production+apps+with+Flutter;Currently+building+Outmate+%F0%9F%9A%80;Post+a+plan.+Find+your+people.+Meet+in+real+life.;Learn+%C2%B7+Build+%C2%B7+Earn" alt="Typing SVG"/></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2600&pause=900&color=8B8B8B&center=true&vCenter=true&width=720&lines=Building+production+apps+with+Flutter;Currently+building+Outmate+%F0%9F%9A%80;Post+a+plan.+Find+your+people.+Meet+in+real+life.;Learn+%C2%B7+Build+%C2%B7+Earn" alt="Typing SVG"/></a>
 
 </div>
-
 ### 🚀 About me
 
 - 📱 **Software Engineer @ BinaryDots** — building production apps with Flutter
