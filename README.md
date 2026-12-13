@@ -1,21 +1,10 @@
-<div align="center">
-Hi 👋, I'm Himanshu Joshi
-[!Typing SVG](https://git.io/typing-svg)
-Flutter Developer Intern @ BinaryDots — building the FretBox apps with Flutter & Dart.
-</div>
+Hi, I'm Himanshu Joshi
 
-💫 About me
-📱 Flutter Developer Intern at BinaryDots, working on production apps
-💙 I build clean, fast mobile apps with Flutter and Dart
-🚀 Always learning, building, and shipping
-💻 Tech stack
-<div align="center">
-!Tech stack
-</div>
-!Flutter !Dart !Java !Python !MySQL !Shell Script
+Software Engineer @ BinaryDots — building production apps with Flutter, and Outmate on the side.
 
-🌐 Connect with me
-[!LinkedIn](https://linkedin.com/in/himanshujoshi03/) [!X](https://x.com/himanshujoshi_3)
-<div align="center">
+- 📱 Flutter · Dart · Java · Spring Boot · Python · Go
+- 🚀 Currently building **Outmate** — post a plan, find your people, meet in real life
+- 🎓 MCA '26, MITS Gwalior
+- 🌐 [LinkedIn](https://www.linkedin.com/in/himanshujoshi31)
+
 Learn · Build · Earn
-</div>
